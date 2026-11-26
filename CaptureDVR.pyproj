@@ -1,0 +1,22 @@
+{
+  "name": "CaptureDVR",
+  "title": "Capture DVR",
+  "version": "1.0.0",
+  "description": "TiVo-style DVR for an HDMI capture card and a Roku",
+  "company": "",
+  "copyright": "",
+  "icon": "packaging/capture-dvr.png",
+  "startup": "run.py",
+  "startupForm": "",
+  "interpreter": "/usr/bin/python3",
+  "args": "",
+  "workingDir": "",
+  "env": "",
+  "publishSingleFile": false,
+  "publishDeb": true,
+  "external": true,
+  "references": [],
+  "settings": [],
+  "saveSettingsOnExit": true,
+  "resources": []
+}
